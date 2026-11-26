@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Riz PDF</string>
+
+    <!-- Navigation -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_alat">Alat</string>
+
+    <!-- Home Screen -->
+    <string name="beranda_judul">Riz PDF</string>
+    <string name="beranda_subjudul">Kelola dokumen PDF Anda</string>
+    <string name="beranda_buka_pdf">Buka PDF</string>
+    <string name="beranda_terakhir_dibuka">Terakhir Dibuka</string>
+    <string name="beranda_belum_ada_file">Belum ada file yang dibuka</string>
+    <string name="beranda_buka_file_pertama">Buka file PDF pertama Anda</string>
+
+    <!-- Tools Screen -->
+    <string name="alat_judul">Alat</string>
+    <string name="alat_gambar_ke_pdf">Gambar ke PDF</string>
+    <string name="alat_gambar_ke_pdf_desc">Gabungkan gambar menjadi satu file PDF</string>
+    <string name="alat_pdf_ke_gambar">PDF ke Gambar</string>
+    <string name="alat_pdf_ke_gambar_desc">Ekspor halaman PDF sebagai gambar</string>
+    <string name="alat_buat_pdf">Buat PDF</string>
+    <string name="alat_buat_pdf_desc">Buat dokumen PDF baru dari teks</string>
+
+    <!-- Reader Screen -->
+    <string name="pembaca_judul">Pembaca PDF</string>
+    <string name="pembaca_halaman">Halaman %1$d dari %2$d</string>
+    <string name="pembaca_error_judul">Tidak Dapat Membuka File</string>
+    <string name="pembaca_error_korup">File PDF rusak atau tidak valid.</string>
+    <string name="pembaca_error_sandi">File PDF dilindungi kata sandi.</string>
+    <string name="pembaca_error_umum">Terjadi kesalahan saat membuka file.</string>
+    <string name="pembaca_coba_lagi">Coba Lagi</string>
+    <string name="pembaca_kembali">Kembali</string>
+    <string name="pembaca_memuat">Memuat halaman…</string>
+
+    <!-- Image to PDF -->
+    <string name="gambar_ke_pdf_judul">Gambar ke PDF</string>
+    <string name="gambar_ke_pdf_pilih">Pilih Gambar</string>
+    <string name="gambar_ke_pdf_tambah">Tambah Gambar</string>
+    <string name="gambar_ke_pdf_hapus">Hapus</string>
+    <string name="gambar_ke_pdf_konversi">Konversi ke PDF</string>
+    <string name="gambar_ke_pdf_memproses">Memproses…</string>
+    <string name="gambar_ke_pdf_berhasil">PDF berhasil dibuat</string>
+    <string name="gambar_ke_pdf_gagal">Gagal membuat PDF</string>
+    <string name="gambar_ke_pdf_kosong">Pilih minimal satu gambar</string>
+    <string name="gambar_ke_pdf_nama_file">Nama file PDF</string>
+
+    <!-- PDF to Images -->
+    <string name="pdf_ke_gambar_judul">PDF ke Gambar</string>
+    <string name="pdf_ke_gambar_pilih">Pilih PDF</string>
+    <string name="pdf_ke_gambar_ekspor">Ekspor Semua Halaman</string>
+    <string name="pdf_ke_gambar_memproses">Mengekspor halaman %1$d dari %2$d…</string>
+    <string name="pdf_ke_gambar_berhasil">%1$d gambar berhasil disimpan</string>
+    <string name="pdf_ke_gambar_gagal">Gagal mengekspor gambar</string>
+
+    <!-- Create PDF -->
+    <string name="buat_pdf_judul">Buat PDF</string>
+    <string name="buat_pdf_judul_dokumen">Judul Dokumen</string>
+    <string name="buat_pdf_isi">Isi Dokumen</string>
+    <string name="buat_pdf_simpan">Simpan PDF</string>
+    <string name="buat_pdf_memproses">Membuat PDF…</string>
+    <string name="buat_pdf_berhasil">PDF berhasil disimpan</string>
+    <string name="buat_pdf_gagal">Gagal membuat PDF</string>
+    <string name="buat_pdf_judul_kosong">Judul tidak boleh kosong</string>
+    <string name="buat_pdf_isi_kosong">Isi dokumen tidak boleh kosong</string>
+    <string name="buat_pdf_nama_file">Nama file</string>
+
+    <!-- Common -->
+    <string name="tutup">Tutup</string>
+    <string name="batal">Batal</string>
+    <string name="simpan">Simpan</string>
+    <string name="hapus">Hapus</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="selesai">Selesai</string>
+    <string name="tidak_diketahui">Tidak diketahui</string>
+    <string name="izin_diperlukan">Izin diperlukan</string>
+    <string name="buka_pengaturan">Buka Pengaturan</string>
+</resources>
