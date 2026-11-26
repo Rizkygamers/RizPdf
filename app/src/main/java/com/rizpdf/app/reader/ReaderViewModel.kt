@@ -81,6 +81,16 @@ class ReaderViewModel(app: Application) : AndroidViewModel(app) {
         initialized = true
         currentUri = uri
         currentNama = nama
+        simpanJob?.cancel()
+        renderJobs.values.forEach { it.cancel() }
+        renderJobs.clear()
+        bitmapCache.evictAll()
+        _renderedPages.value = emptyMap()
+        _ukuranHalaman.value = emptyList()
+        _halamanSaat.value = 0
+        _offsetHalaman.value = 0f
+        _zoom.value = 1f
+        _snackbarPulih.value = null
         _sedangMuat.value = true
         _error.value = null
 

@@ -21,6 +21,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.io.File
 
 class HomeViewModel(app: Application) : AndroidViewModel(app) {
@@ -75,7 +76,9 @@ class HomeViewModel(app: Application) : AndroidViewModel(app) {
                 bisaDibukaUlang = true
             )
             recentStore.upsert(entry)
-            onNavigate(uri.toString(), nama)
+            withContext(Dispatchers.Main) {
+                onNavigate(uri.toString(), nama)
+            }
         }
     }
 
@@ -93,19 +96,28 @@ class HomeViewModel(app: Application) : AndroidViewModel(app) {
             val uri = Uri.parse(entry.uri)
             try {
                 val pfd = context.contentResolver.openFileDescriptor(uri, "r")
-                    ?: run { onError("File tidak dapat dibuka."); return@launch }
+                    ?: run {
+                        withContext(Dispatchers.Main) { onError("File tidak dapat dibuka.") }
+                        return@launch
+                    }
                 try {
                     PdfRenderer(pfd).close()
                 } finally {
                     pfd.close()
                 }
                 recentStore.upsert(entry.copy(terakhirDibuka = System.currentTimeMillis()))
-                onNavigate(entry.uri, entry.nama)
+                withContext(Dispatchers.Main) {
+                    onNavigate(entry.uri, entry.nama)
+                }
             } catch (e: SecurityException) {
                 recentStore.upsert(entry.copy(bisaDibukaUlang = false))
-                onError("Izin akses file dicabut. File tidak bisa dibuka lagi.")
+                withContext(Dispatchers.Main) {
+                    onError("Izin akses file dicabut. File tidak bisa dibuka lagi.")
+                }
             } catch (_: Exception) {
-                onError("File tidak dapat dibuka. Mungkin rusak atau tidak didukung.")
+                withContext(Dispatchers.Main) {
+                    onError("File tidak dapat dibuka. Mungkin rusak atau tidak didukung.")
+                }
             }
         }
     }

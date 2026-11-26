@@ -103,7 +103,7 @@ fun ReaderScreen(
     onKembali: () -> Unit,
     navigateTo: (Screen) -> Unit
 ) {
-    val vm: ReaderViewModel = viewModel()
+    val vm: ReaderViewModel = viewModel(key = uri)
     val context = LocalContext.current
     val view = LocalView.current
     val lifecycleOwner = LocalLifecycleOwner.current
