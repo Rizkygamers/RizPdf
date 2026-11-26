@@ -6,6 +6,7 @@ import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts.CreateDocument
 import androidx.activity.result.contract.ActivityResultContracts.PickMultipleVisualMedia
 import androidx.activity.result.contract.ActivityResultContracts.PickVisualMedia
@@ -202,7 +203,7 @@ fun ImageToPdfScreen(modifier: Modifier = Modifier, onKembali: () -> Unit) {
                 }
                 item {
                     FilledTonalButton(
-                        onClick = { pickerLauncher.launch(PickVisualMedia.ImageOnly) },
+                        onClick = { pickerLauncher.launch(PickVisualMediaRequest(PickVisualMedia.ImageOnly)) },
                         modifier = Modifier.fillMaxWidth()
                     ) {
                         Icon(painterResource(R.drawable.ic_add), contentDescription = null)

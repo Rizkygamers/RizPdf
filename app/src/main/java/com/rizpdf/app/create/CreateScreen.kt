@@ -278,8 +278,7 @@ fun CreateScreen(modifier: Modifier = Modifier, onKembali: () -> Unit) {
         val sheetState = rememberModalBottomSheetState()
         ModalBottomSheet(
             onDismissRequest = { showAddSheet = false },
-            sheetState = sheetState,
-            windowInsets = WindowInsets(0)
+            sheetState = sheetState
         ) {
             Column(Modifier.padding(bottom = 24.dp)) {
                 Text(
